@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bg: #FAF6F5;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #F6EEEE;
+    --color-border: #E8D7DA;
+    --color-border-hover: #D4BFC3;
+    --color-primary: #824453;
+    --color-primary-hover: #6D3643;
+    --color-primary-light: #F4E8EA;
+    --color-accent: #E8C5C8;
+    --color-accent-gold: #C88A58;
+    --color-text-main: #2C2224;
+    --color-text-muted: #6B5B60;
+    --color-text-subtle: #8E7C82;
+  }
+
+  .dark {
+    --color-bg: #140E10;
+    --color-surface: #20171A;
+    --color-surface-hover: #2B1F23;
+    --color-border: #3A2B30;
+    --color-border-hover: #503C42;
+    --color-primary: #E09AA8;
+    --color-primary-hover: #F2B0BD;
+    --color-primary-light: #2D1A20;
+    --color-accent: #A2586B;
+    --color-accent-gold: #E6B082;
+    --color-text-main: #F7F2F3;
+    --color-text-muted: #BDACB0;
+    --color-text-subtle: #8E7C82;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
+  }
+}
+
+/* Glassmorphism & Custom Effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+}
+
+.dark .glass-panel {
+  background: rgba(32, 23, 26, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+}
+
+.glass-nav {
+  background: rgba(250, 246, 245, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dark .glass-nav {
+  background: rgba(20, 14, 16, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-hover);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
